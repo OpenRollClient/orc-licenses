@@ -31,6 +31,16 @@ The Steam agreement brings three things together.
 
 You must be at least 18 and meet the age of majority where you live.
 
+## 🔐 What does “anti-circumvention” mean?
+
+**Use the access ORC gives you.** If your preview ends, sign in and accept the Terms to keep playing. If you need access for an organization, ask ORC for written approval and a dedicated account under a separate paid license.
+
+Don’t bypass controls that protect the app or its content, or ask someone else to do it for you. You can still use [offline play](en.md#13-offline-use--stay-current) as allowed by the Terms.
+
+Exceptions under the law or a separate written license from ORC still apply. Bypassing a protection may have consequences under the US Digital Millennium Copyright Act (DMCA). Breaking a rule doesn’t automatically mean you’ve violated that law.
+
+[Read the anti-circumvention clause](en.md#technological-protection-measures-and-anti-circumvention)
+
 ## Need a refund?
 
 For a Steam purchase, [request a refund through Steam Support](https://help.steampowered.com/). Steam’s purchase terms and your statutory rights apply.

@@ -26,13 +26,19 @@ Use beyond the anonymous preview requires an Account and acceptance of the then-
 
 The Service and its Content are licensed. We grant you a limited, personal, non-exclusive, non-transferable license to use the Service, including ordinary installation, downloading and local caching, and offline use under Section 13. We may suspend or terminate this license under Section 16. All rights not expressly granted are reserved.
 
-Subject to rights that applicable law does not allow us to restrict, you may not modify, patch, adapt, reverse engineer, decompile, disassemble, derive source code from or bypass technical protections of proprietary ORC software unless ORC expressly authorizes the activity in a separate written license. Except for copies or uses expressly authorized by these Terms, a separate applicable license or rights you cannot waive, you may not copy for distribution, sell, rent, sublicense, redistribute, rehost or bundle the ORC client, server software, source code, proprietary assets or any part of them. This restriction covers original and modified copies and incorporation into another product or system.
+Subject to rights that applicable law does not allow us to restrict, you may not modify, patch, adapt, reverse engineer, decompile, disassemble or derive source code from proprietary ORC software unless ORC expressly authorizes the activity in a separate written license. Except for copies or uses expressly authorized by these Terms, a separate applicable license or rights you cannot waive, you may not copy for distribution, sell, rent, sublicense, redistribute, rehost or bundle the ORC client, server software, source code, proprietary assets or any part of them. This restriction covers original and modified copies and incorporation into another product or system.
 
 Access to proprietary source code does not itself grant permission to modify or integrate it. If ORC separately authorizes you to modify its proprietary source or integrate its proprietary code or systems into another product or system, that permission is conditional on source sharing. Report every modification and submit its complete source as a pull request or collaboration submission to the ORC repository or channel designated in the authorization. ORC decides whether to accept or merge it and has no obligation to do either.
 
 For an authorized integration, you must also provide ORC the complete corresponding source of the combined product or system as integrated, including the integration code and the build and installation materials needed to use, build and modify it. Before distributing the integration or making it available to other users, make that source available to them as well. Obtain the rights needed to share that source before integrating. Source sharing under this section does not require sharing passwords, private keys or user data.
 
 These restrictions preserve rights that cannot be waived under applicable law. Components released under their own licenses, including open-source components, remain available under those licenses.
+
+#### Technological protection measures and anti-circumvention
+
+Unless ORC expressly authorizes the activity in a separate written license or applicable law permits it, you may not avoid, bypass, remove, deactivate or impair a technological measure that controls access to ORC software or Content or protects the rights of a copyright owner in those works. This includes measures that limit access to an authorized preview, Account or license. You may not direct anyone else to circumvent these measures on your behalf.
+
+Nothing in this section limits applicable statutory exceptions or exemptions. ORC reserves the right to seek remedies for breach of these Terms and, where the separate legal requirements are met, for violations of the Digital Millennium Copyright Act under 17 U.S.C. §§ 1201 and 1203. A breach of these Terms alone does not establish a DMCA violation.
 
 ### 6. Commercial Play License
 

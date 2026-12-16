@@ -40,6 +40,16 @@ You give ORC permission to host, display, copy and send your map as needed to ru
 
 If you deliberately submit the map for inclusion in ORC, you grant a **permanent, worldwide, royalty-free license you can’t revoke**. ORC can adapt and distribute it as part of the service and grant sublicenses. Acceptance and payment aren’t guaranteed.
 
+## 🔐 What does “anti-circumvention” mean?
+
+**Use the access ORC gives you.** If your preview ends, sign in and accept the Terms to keep playing. If you need access for an organization, ask ORC for written approval and a dedicated account under a separate paid license.
+
+Don’t bypass controls that protect the app or its content, or ask someone else to do it for you. You can still use [offline play](en.md#13-offline-use--stay-current) as allowed by the Terms.
+
+Exceptions under the law or a separate written license from ORC still apply. Bypassing a protection may have consequences under the US Digital Millennium Copyright Act (DMCA). Breaking a rule doesn’t automatically mean you’ve violated that law.
+
+[Read the anti-circumvention clause](en.md#technological-protection-measures-and-anti-circumvention)
+
 ## What about AI?
 
 **ORC doesn’t use your data to train, customize or improve AI models.** We don’t run our own custom models or store your prompts or responses in an ORC AI system.
