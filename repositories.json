@@ -1,0 +1,186 @@
+{
+  "reviewed": "2026-12-16",
+  "repositories": [
+    {
+      "repository": "bgs",
+      "url": "https://github.com/OpenRollClient/bgs",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/bgs",
+      "declaredLicense": null,
+      "documents": [
+        {
+          "name": "THIRD-PARTY-NOTICES.txt",
+          "url": "https://github.com/OpenRollClient/bgs/blob/v0.1.0/THIRD-PARTY-NOTICES.txt"
+        }
+      ]
+    },
+    {
+      "repository": "bots",
+      "url": "https://github.com/OpenRollClient/bots",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/bots",
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "dice",
+      "url": "https://github.com/OpenRollClient/dice",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/dice",
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "flags",
+      "url": "https://github.com/OpenRollClient/flags",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/flags",
+      "declaredLicense": "MIT",
+      "documents": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/OpenRollClient/flags/blob/v0.1.0/LICENSE"
+        },
+        {
+          "name": "LICENSE.contributors",
+          "url": "https://github.com/OpenRollClient/flags/blob/v0.1.0/LICENSE.contributors"
+        }
+      ]
+    },
+    {
+      "repository": "grid",
+      "url": "https://github.com/OpenRollClient/grid",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/grid",
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "guid",
+      "url": "https://github.com/OpenRollClient/guid",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/guid",
+      "declaredLicense": "MIT",
+      "documents": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/OpenRollClient/guid/blob/v0.1.0/LICENSE"
+        }
+      ]
+    },
+    {
+      "repository": "observable",
+      "url": "https://github.com/OpenRollClient/observable",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/observable",
+      "declaredLicense": "MIT",
+      "documents": [
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/OpenRollClient/observable/blob/v0.1.0/LICENSE"
+        }
+      ]
+    },
+    {
+      "repository": "orc-bgs-wasm",
+      "url": "https://github.com/OpenRollClient/orc-bgs-wasm",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/bgs-wasm",
+      "declaredLicense": null,
+      "documents": [
+        {
+          "name": "THIRD-PARTY-NOTICES.txt",
+          "url": "https://github.com/OpenRollClient/orc-bgs-wasm/blob/v0.1.0/THIRD-PARTY-NOTICES.txt"
+        }
+      ]
+    },
+    {
+      "repository": "orc-cli",
+      "url": "https://github.com/OpenRollClient/orc-cli",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/cli",
+      "declaredLicense": "UNLICENSED",
+      "documents": []
+    },
+    {
+      "repository": "orc-content",
+      "url": "https://github.com/OpenRollClient/orc-content",
+      "ref": "acf5ebf259d8b720b0a088c5b6bcdfe48b31da36",
+      "package": null,
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "orc-content-base",
+      "url": "https://github.com/OpenRollClient/orc-content-base",
+      "ref": "cf3f1bed4a474dd1300802378b8f10102520c8ba",
+      "package": null,
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "orc-content-package-dice",
+      "url": "https://github.com/OpenRollClient/orc-content-package-dice",
+      "ref": "5db061c748926f831d0e96b78699a3a941a6bf39",
+      "package": null,
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "orc-content-package-vfxs",
+      "url": "https://github.com/OpenRollClient/orc-content-package-vfxs",
+      "ref": "c88ed8e2849ed373a05ba7f3266a2ae0b2283201",
+      "package": null,
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "orc-dice-physics-wasm",
+      "url": "https://github.com/OpenRollClient/orc-dice-physics-wasm",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/dice-physics-wasm",
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "orc-mcp",
+      "url": "https://github.com/OpenRollClient/orc-mcp",
+      "ref": "v0.2.0",
+      "package": "@openrollclient/mcp",
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "orc-orky",
+      "url": "https://github.com/OpenRollClient/orc-orky",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/orky",
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "orc-vfx",
+      "url": "https://github.com/OpenRollClient/orc-vfx",
+      "ref": "32ad9735657fb3e9df5f89825739115fd4547977",
+      "package": null,
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "rng",
+      "url": "https://github.com/OpenRollClient/rng",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/rng",
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
+      "repository": "tweens",
+      "url": "https://github.com/OpenRollClient/tweens",
+      "ref": "v0.1.0",
+      "package": "@openrollclient/tweens",
+      "declaredLicense": null,
+      "documents": []
+    }
+  ]
+}
