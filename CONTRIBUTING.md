@@ -1,9 +1,17 @@
-# Adding a document
+# Publishing OpenRollClient agreements
 
-1. Identify the product, release or document version, effective date, language, channel and public source. Verify the approved text against the copy distributed to users. Keep drafts and private agreements outside this public repository.
-2. Add a versioned directory. Use `player-terms/<version>/<locale>.md` for player terms and `eula/<version>/<locale>.md` for platform agreements. Use `software/<repository>/<version>/` and `notices/<repository>/<version>/` for original license and attribution files. Preserve original names and copyright lines.
-3. Keep commentary outside the agreement. Label translations and summaries accurately. Record corrections separately so older releases remain traceable.
-4. Link the document from the player guide or repository register. For packages update `repositories.json` with the corresponding tag or commit and public source links. Check both the release archive and its source repository.
-5. Review the diff, including the actual uploaded files. Confirm that no private correspondence, account details or unpublished assets are included. Verify links and file contents again after publication.
+Keep this repository limited to OpenRollClient’s own published licenses and agreements. Keep drafts and private records out of the public repository. Package licenses and dependency notices belong with the software that distributes them.
 
-Publishing an archive entry does not update the in-game acceptance flow, Steam agreement or npm metadata. Track those separately when an approved change requires distribution.
+## Publish here first
+
+1. Confirm the approved text, effective date, version, languages and affected channels. Check whether a change to the Terms or Privacy Policy also requires an updated Steam agreement.
+2. Add each approved document under its own directory using the version and locale, for example `privacy/0.9.1/en.md`. Preserve earlier versions. Keep explanations outside the legal text.
+3. Update the [current document list](README.md#current-documents), the player guide and any affected indexes. Verify the published files on GitHub before distributing them.
+
+## Update every affected channel
+
+- Update the website’s [Terms](https://openrollclient.com/terms), [Privacy Policy](https://openrollclient.com/privacy) and [Legal page](https://openrollclient.com/legal), the in-app and bundled desktop copies, and the [Steam agreement](https://store.steampowered.com/eula/3325630_eula_0). Check every published language and any other location that reproduces or references the changed document.
+- Link to the [current document list](https://github.com/OpenRollClient/orc-licenses#current-documents) for updates. For confirmations, identify the document, version and language and link to that exact version. Preserve earlier acceptance records.
+- Verify each published copy against this repository, including version labels, dates, text and links. Check any required acceptance prompts. Record the published URLs or build IDs and any pending platform reviews in the release record. Keep the rollout open until all affected copies are verified.
+
+A GitHub commit alone does not deploy the website, update installed clients or publish a Steam agreement.

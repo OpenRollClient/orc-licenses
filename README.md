@@ -1,23 +1,19 @@
-# OpenRollClient licenses
+# OpenRollClient licenses and agreements
 
-Find the agreement for your use of OpenRollClient (ORC), or look up the license shipped with a particular software release.
+This repository is the source of truth for OpenRollClient’s own licenses, Terms of Service, Privacy Policy and platform agreements. Use this page to check the current versions. Each document link identifies a specific version.
 
-| I want to… | Where to look |
-| --- | --- |
-| Play a game, host a table or share my own work | [Terms of Service](https://openrollclient.com/terms) · [Player guide](PLAYERS.md) |
-| Check the agreement for an installed copy | [End-user agreement record](PLAYERS.md#installed-copies) |
-| Review how account and gameplay data are handled | [Privacy Policy](https://openrollclient.com/privacy) |
-| Use or redistribute a library, CLI or WebAssembly module | [Software and content register](REPOSITORIES.md) |
-| Find a notice for a dependency or an asset pack | [Third-party notices and content](REPOSITORIES.md#notices-and-assets) |
+## Current documents
 
-## Archived documents
+| English document | Version | Effective date |
+| --- | --- | --- |
+| [Terms of Service](player-terms/0.9.1/en.md) | 0.9.1 | December 14, 2026 |
+| [Privacy Policy](privacy/0.9.1/en.md) | 0.9.1 | December 14, 2026 |
+| [Steam end-user license agreement](eula/0.9.1/en.md) | 0.9.1 | December 14, 2026 |
 
-[Player terms 0.9.1](player-terms/0.9.1/en.md) · [Steam agreement record](eula/README.md) · [Software licenses](software/) · [Third-party notices](notices/)
+The [player guide](PLAYERS.md) points to relevant sections for playing, hosting and sharing content. The Steam agreement includes the Terms of Service, Privacy Policy and a Steam update notice.
 
-## How to read the archive
+## Checking a copy
 
-Start with the product, version and distribution channel. A game agreement, a software license and a third-party attribution answer different questions. Each record identifies its own scope. This index grants no additional rights.
+Compare the version, effective date and wording shown on the website, in the app or on Steam with the corresponding document here. To report a difference, [open an issue](https://github.com/OpenRollClient/orc-licenses/issues/new) with the platform, language and version. Keep account details private.
 
-Keep the version supplied with your copy. A new entry here does not change the terms of an earlier release. For a missing document or a broken reference, [open an issue](https://github.com/OpenRollClient/orc-licenses/issues/new) with the product, version and public link. Leave account details and private agreements out of public issues.
-
-Maintainers can follow the [archive procedure](CONTRIBUTING.md) when adding a document.
+Maintainers [publish approved changes here first](CONTRIBUTING.md), then update and verify each place that distributes or references the document.
