@@ -34,8 +34,13 @@ If you deliberately submit the map for inclusion in ORC, you grant a **permanent
 
 ## What about AI?
 
-- **Using AI features?** Third parties process prompts. Keep personal and confidential details out and review the results before using them.
-- **Building an AI tool?** You need direct written permission to use ORC, its code or its content to train, fine-tune or ground a model, or to access ORC through automated agents.
+**ORC doesn’t use your data to train, customize or improve AI models.** We don’t run our own custom models or keep a copy of your prompts or responses for AI training.
+
+When you use an AI feature, an external provider may process your prompt to generate a response. The provider’s own policies govern how it handles and stores that input.
+
+**Before you send a prompt**, leave out personal or confidential details. Review the response before using it.
+
+**Building an AI tool?** You need direct written permission to use ORC, its code or its content to train, fine-tune or ground a model, or to access ORC through automated agents.
 
 For software restrictions, account suspension, liability and disputes, see sections 5 and 16–21 of the [Terms of Service](en.md).
 
