@@ -34,7 +34,7 @@ If you deliberately submit the map for inclusion in ORC, you grant a **permanent
 
 ## What about AI?
 
-**ORC doesn’t use your data to train, customize or improve AI models.** We don’t run our own custom models or keep a copy of your prompts or responses for AI training.
+**ORC doesn’t use your data to train, customize or improve AI models.** We don’t run our own custom models or store your prompts or responses in an ORC AI system.
 
 When you use an AI feature, an external provider may process your prompt to generate a response. The provider’s own policies govern how it handles and stores that input.
 
