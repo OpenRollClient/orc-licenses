@@ -18,9 +18,9 @@ The Steam agreement brings three things together.
 
 ## Taking your game offline?
 
-1. Sign in while you’re online and accept the current Terms.
-2. Keep the app reasonably up to date.
-3. When you reconnect, the app checks your account again.
+**Before you use ORC offline, sign in and accept the current Terms.** The anonymous preview is online only, even if you still have time left or files saved on your device.
+
+Keep the app reasonably up to date. When you reconnect, the app checks your account again.
 
 > [!TIP]
 > **Lost your connection mid-session?** Losing internet access alone won’t delete ORC content cached on your device.

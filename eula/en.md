@@ -2,7 +2,7 @@
 
 ### 1. The Agreement
 
-These Terms of Service (the "Terms") govern the OpenRollClient application, websites and related services (the "Service"). They are between you and Open Digital Nexus Developers, Inc., a Delaware C Corporation, USA (registered agent: 131 Continental Dr, Suite 305, Newark, DE 19713, US) ("ORC", "we", "us"). By accepting the Terms in-app, you agree to the version presented to you. The limited anonymous preview is available only to eligible individuals under Section 2. If you do not accept these Terms, you may not continue beyond that preview.
+These Terms of Service (the "Terms") govern the OpenRollClient application, websites and related services (the "Service"). They are between you and Open Digital Nexus Developers, Inc., a Delaware C Corporation, USA (registered agent: 131 Continental Dr, Suite 305, Newark, DE 19713, US) ("ORC", "we", "us"). By accepting the Terms in-app, you agree to the version presented to you. The limited anonymous preview is available online only to eligible individuals under Section 2. If you do not accept these Terms, you may not continue beyond that preview.
 
 ### 2. Eligibility — Adults, Natural Persons Only
 
@@ -72,7 +72,7 @@ If you deliberately submit material for adoption into the official Service, you 
 
 ### 13. Offline Use — Stay Current
 
-Offline use is permitted for previously-authenticated Accounts, conditioned on keeping the application reasonably up to date and accepting the then-current Terms; the application revalidates the Account when a connection is available. Locally cached Service Content is removed only under an explicit removal order issued by the Service (termination or deletion) — never by mere connectivity loss or session expiry.
+You may use the application offline only after you have signed in to your Account and accepted the then-current Terms. The anonymous preview does not authorize offline use, even if you have time remaining or Content cached on your device. You must keep the application reasonably up to date. The application revalidates your Account when a connection is available. Locally cached Service Content is removed only under an explicit removal order issued by the Service (termination or deletion) — never by mere connectivity loss or session expiry.
 
 ### 14. Support, Purchases & Donations
 

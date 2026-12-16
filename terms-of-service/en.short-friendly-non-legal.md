@@ -12,6 +12,10 @@ You must be **at least 18**, meet the age of majority where you live and be able
 
 Once you’re ready to go beyond the anonymous preview, you’ll need an account and must accept the current Terms.
 
+## Can I use ORC offline?
+
+**Before you use ORC offline, sign in and accept the current Terms.** The anonymous preview is online only, even if you still have time left or files saved on your device.
+
 ## Can I take a look for work?
 
 **Playing with friends after work?** Your employer doesn’t matter if you’re playing for yourself.
