@@ -12,7 +12,7 @@ The Steam agreement brings three things together.
 
 | Part | What it covers |
 | --- | --- |
-| [Terms of Service · TL;DR](../player-terms/en.short-friendly-non-legal.md) | Who can play, paid sessions and what happens to your creations |
+| [Terms of Service · TL;DR](../terms-of-service/en.short-friendly-non-legal.md) | Who can play, paid sessions and what happens to your creations |
 | [Privacy Policy · TL;DR](../privacy/en.short-friendly-non-legal.md) | Where your data goes and what you can control |
 | Steam update notice | How you’ll learn about changes to the agreement |
 
