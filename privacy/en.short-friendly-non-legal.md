@@ -1,19 +1,41 @@
-# Privacy Policy
+# 🔒 Privacy Policy
 
-**[Read the full legal text in English (en.md)](en.md)** · Version 0.9.1 · Effective December 14, 2026
+> [!NOTE]
+> **Plain-language summary · No legal effect**<br>
+> [Read the official legal text →](en.md)
 
-## TL;DR
+**TL;DR** — Your campaign can live on your device. Playing online sends data through ORC, and cloud features can save it on our servers.
 
-This plain-language summary has no legal effect. The [full legal text](en.md) governs if anything here differs.
+## Where does my data go?
 
-**Does my campaign stay on my device?** You can keep local copies. Online play sends data through ORC, and cloud features can save characters, campaign memberships and shared table state on our servers.
+| When you… | What happens |
+| --- | --- |
+| Work on a character or map | You can keep a working copy on your device. |
+| Join an online game | Game data travels through ORC. Cloud saves can include characters, campaign membership and the state of your table. |
+| Sign in or ask for help | We handle account details, linked sign-ins, records of terms you’ve accepted and support messages. |
+| Make a payment | Payment providers handle your card details separately. |
 
-**What else does ORC collect?** Account details, linked sign-ins, acceptance records and support messages are among the data we handle. Diagnostics can include device details, errors and your account ID or username. Payment providers handle card details separately. Some providers may process data abroad.
+Some providers may process data outside your country.
 
-**Can I turn off telemetry?** Yes, in settings. Usage telemetry has a 90-day retention limit. Opting out doesn’t erase earlier reports or stop records needed to run and protect the service.
+## Can I turn off usage tracking?
 
-**What happens if I close my account?** We disable sign-in and remove or replace identifying profile details. Shared campaign records may remain so other players can keep playing. Some records may also remain for security, support, legal obligations or proof of acceptance. Backups expire on their own schedule.
+**Yes.** You can turn off usage telemetry in **Settings**. These reports help diagnose problems and can include device details, errors and your account ID or username.
 
-**How do I ask about my data?** Email [privacy@openrollclient.com](mailto:privacy@openrollclient.com). Depending on where you live, you may have rights to access, correct, export or delete your data. See sections 8 and 10 of the [full policy](en.md).
+- We keep usage telemetry for up to **90 days**.
+- Opting out won’t erase reports already collected.
+- We still keep records needed to run and protect the service.
 
-[All OpenRollClient agreements](../README.md#current-documents)
+## What if I close my account?
+
+We disable sign-in and remove or replace identifying details in your profile. Some information can stay behind.
+
+- **At the table** — Shared campaign records may remain so your group can keep playing.
+- **Behind the scenes** — We may need records for support, security, legal obligations or proof of acceptance. Backups expire on their own schedule.
+
+## Want a copy of your data?
+
+Email [privacy@openrollclient.com](mailto:privacy@openrollclient.com). Depending on where you live, you may have the right to access, correct, export or delete your data. See sections 8 and 10 of the [Privacy Policy](en.md).
+
+---
+
+[← All agreements](../README.md#current-documents) · [Full legal text](en.md)

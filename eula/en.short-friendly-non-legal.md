@@ -1,21 +1,46 @@
-# Steam end-user license agreement
+# 🎮 Steam end-user license agreement
 
-**[Read the full legal text in English (en.md)](en.md)** · Version 0.9.1 · Effective December 14, 2026
+> [!NOTE]
+> **Plain-language summary · No legal effect**<br>
+> [Read the official legal text →](en.md)
 
-## TL;DR
+**TL;DR** — You can play offline after signing in and accepting the current Terms. If you buy ORC on Steam, Steam Support handles refund requests.
 
-This plain-language summary has no legal effect. The [full legal text](en.md) governs if anything here differs.
+## What am I accepting?
 
-**What am I accepting on Steam?** The [Steam agreement](en.md) brings together ORC’s Terms of Service, Privacy Policy and a notice about Steam updates. You can read the [Terms summary](../player-terms/en.short-friendly-non-legal.md) and [Privacy summary](../privacy/en.short-friendly-non-legal.md) separately.
+The Steam agreement brings three things together.
 
-**Can I play offline?** Yes, after signing in and accepting the current Terms. Keep the app reasonably up to date. It checks your account again when you reconnect. Losing your connection alone won’t clear cached ORC content.
+| Part | What it covers |
+| --- | --- |
+| [Terms of Service · TL;DR](../player-terms/en.short-friendly-non-legal.md) | Who can play, paid sessions and what happens to your creations |
+| [Privacy Policy · TL;DR](../privacy/en.short-friendly-non-legal.md) | Where your data goes and what you can control |
+| Steam update notice | How you’ll learn about changes to the agreement |
 
-**Can I host paid games?** Individual adults acting for themselves can charge for sessions with visible ORC credit and a link where supported. Organizations need a separate paid license. The age requirement is 18 or the local age of majority, whichever is higher.
+## Taking your game offline?
 
-**Where do I request a refund?** If you bought ORC on Steam, use [Steam Support](https://help.steampowered.com/). Steam’s purchase terms and your statutory rights apply.
+1. Sign in while you’re online and accept the current Terms.
+2. Keep the app reasonably up to date.
+3. When you reconnect, the app checks your account again.
 
-**Will Steam and the website update together?** Their schedules can differ. ORC will make revised terms available to Steam players and request acceptance where required before changes apply.
+> [!TIP]
+> **Lost your connection mid-session?** Losing internet access alone won’t delete ORC content cached on your device.
 
-[View the agreement on Steam](https://store.steampowered.com/eula/3325630_eula_0) · App ID 3325630
+## Can I charge for a game?
 
-[All OpenRollClient agreements](../README.md#current-documents)
+**Yes, if you’re acting for yourself.** Give OpenRollClient visible credit and link to [our website](https://openrollclient.com/) wherever the format allows. Organizations need a separate paid license.
+
+You must be at least 18 and meet the age of majority where you live.
+
+## Need a refund?
+
+For a Steam purchase, [request a refund through Steam Support](https://help.steampowered.com/). Steam’s purchase terms and your statutory rights apply.
+
+## Why might the website look different?
+
+Steam and the web can update on different schedules. We’ll make revised terms available to Steam players and request acceptance where required before the changes apply.
+
+[View the agreement on Steam ↗](https://store.steampowered.com/eula/3325630_eula_0)
+
+---
+
+[← All agreements](../README.md#current-documents) · [Full legal text](en.md)

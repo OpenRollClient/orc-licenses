@@ -1,21 +1,44 @@
-# Terms of Service
+# 🎲 Terms of Service
 
-**[Read the full legal text in English (en.md)](en.md)** · Version 0.9.1 · Effective December 14, 2026
+> [!NOTE]
+> **Plain-language summary · No legal effect**<br>
+> [Read the official legal text →](en.md)
 
-## TL;DR
+**TL;DR** — Playing on your own behalf? You can run paid games and keep the rights to your original work. A few rules change when you represent an organization or submit work for official use.
 
-This plain-language summary has no legal effect. The [full legal text](en.md) governs if anything here differs.
+## Who can play?
 
-**Can I run a paid game?** Yes. If you’re acting for yourself, you can charge for GM sessions and monetize streams or recordings of ordinary play. Give OpenRollClient visible credit and link to [the official site](https://openrollclient.com/) where possible. A business or organization needs a separate paid license before anyone uses ORC on its behalf.
+You must be **at least 18**, meet the age of majority where you live and be able to enter a contract. You may encounter mature content.
 
-**Who can play?** You must be at least 18, meet the age of majority where you live and be able to enter a contract. Beyond the anonymous preview, you need an account and must accept the current Terms. You may encounter mature content.
+Once you’re ready to go beyond the anonymous preview, you’ll need an account and must accept the current Terms.
 
-**Who owns my campaign?** You keep your rights. When you share material through ORC, you give us permission to handle it to run and improve the service. Only share work you have permission to use. You can sell original content you have the rights to sell.
+## Can I earn money with ORC?
 
-**What if I submit something for official use?** That’s a bigger commitment than sharing at your table. You give ORC a permanent license you can’t revoke, including permission to adapt and distribute the work as part of ORC and grant sublicenses. Payment isn’t guaranteed.
+| What you want to do | What you need |
+| --- | --- |
+| Charge for GM sessions or monetize streams and recordings of ordinary play | Act on your own behalf. Credit OpenRollClient visibly and link to [our website](https://openrollclient.com/) wherever the format allows. |
+| Sell an adventure you wrote | Make sure you have the rights to everything you’re selling. |
+| Use ORC on behalf of a company or organization | Get a separate paid license from ORC first. |
 
-**What about AI?** Third parties process AI inputs, so keep personal and confidential information out of prompts. You need direct written permission to use ORC, its content or code to train or ground an AI system, or to access the service through automated agents.
+## Who owns the map I made?
 
-For software restrictions, account suspension, liability and disputes, see sections 5 and 16–21 of the [full Terms](en.md).
+**You keep your rights.** Only share material you have permission to use. How you share it matters.
 
-[All OpenRollClient agreements](../README.md#current-documents)
+### Sharing it with your group
+
+You give ORC permission to host, display, copy and send your map as needed to run and improve the service.
+
+### Offering it for official use
+
+If you deliberately submit the map for inclusion in ORC, you grant a **permanent, worldwide, royalty-free license you can’t revoke**. ORC can adapt and distribute it as part of the service and grant sublicenses. Acceptance and payment aren’t guaranteed.
+
+## What about AI?
+
+- **Using AI features?** Third parties process prompts. Keep personal and confidential details out and review the results before using them.
+- **Building an AI tool?** You need direct written permission to use ORC, its code or its content to train, fine-tune or ground a model, or to access ORC through automated agents.
+
+For software restrictions, account suspension, liability and disputes, see sections 5 and 16–21 of the [Terms of Service](en.md).
+
+---
+
+[← All agreements](../README.md#current-documents) · [Full legal text](en.md)
