@@ -4,11 +4,13 @@ This repository is the source of truth for OpenRollClient’s own licenses, Term
 
 ## Current documents
 
-| English document | Version | Effective date |
-| --- | --- | --- |
-| [Terms of Service](player-terms/en.md) | 0.9.1 | December 14, 2026 |
-| [Privacy Policy](privacy/en.md) | 0.9.1 | December 14, 2026 |
-| [Steam end-user license agreement](eula/en.md) | 0.9.1 | December 14, 2026 |
+**Use the full legal text for publication and acceptance.** Each folder’s README is a friendly summary. The English legal document is always named `en.md`.
+
+| Document | Friendly summary | Official legal text | Version | Effective date |
+| --- | --- | --- | --- | --- |
+| Terms of Service | [TL;DR](player-terms/README.md) | [Full legal text](player-terms/en.md) | 0.9.1 | December 14, 2026 |
+| Privacy Policy | [TL;DR](privacy/README.md) | [Full legal text](privacy/en.md) | 0.9.1 | December 14, 2026 |
+| Steam end-user license agreement | [TL;DR](eula/README.md) | [Full legal text](eula/en.md) | 0.9.1 | December 14, 2026 |
 
 The [player guide](PLAYERS.md) points to relevant sections for playing, hosting and sharing content. The Steam agreement includes the Terms of Service, Privacy Policy and a Steam update notice.
 

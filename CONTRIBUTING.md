@@ -5,7 +5,7 @@ Keep this repository limited to OpenRollClient’s own published licenses and ag
 ## Publish here first
 
 1. Confirm the approved text, effective date, version, languages and affected channels. Check whether a change to the Terms or Privacy Policy also requires an updated Steam agreement.
-2. Update the existing file in place, for example `privacy/en.md`. Keep one current copy per document and language. Keep explanations outside the legal text.
+2. Update the existing file in place, for example `privacy/en.md`. Keep one current copy per document and language. Use `en.md` for the full English legal text. Keep the friendly TL;DR in the same folder’s `README.md`. Review the summary against the approved wording and update its version, effective date and legal link with each release. Use only the full legal document for publication and acceptance.
 3. Update the [current document list](README.md#current-documents), the player guide and any affected indexes. Tag the publication commit with the release version, for example `v0.9.1`. Preserve existing tags. Verify the published files and tag on GitHub before distributing them.
 
 ## Update every affected channel
