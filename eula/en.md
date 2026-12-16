@@ -1,14 +1,18 @@
-## Terms of Service v0.9.1
-
-Effective 2026-12-14
+## Terms of Service — Pending release
 
 ### 1. The Agreement
 
-These Terms of Service (the "Terms") govern the OpenRollClient application, websites and related services (the "Service"). They are between you and Open Digital Nexus Developers, Inc., a Delaware C Corporation, USA (registered agent: 131 Continental Dr, Suite 305, Newark, DE 19713, US) ("ORC", "we", "us"). By accepting the Terms in-app, you agree to the version presented to you. If you do not agree, do not use the Service beyond the anonymous preview.
+These Terms of Service (the "Terms") govern the OpenRollClient application, websites and related services (the "Service"). They are between you and Open Digital Nexus Developers, Inc., a Delaware C Corporation, USA (registered agent: 131 Continental Dr, Suite 305, Newark, DE 19713, US) ("ORC", "we", "us"). By accepting the Terms in-app, you agree to the version presented to you. The limited anonymous preview is available only to eligible individuals under Section 2. If you do not accept these Terms, you may not continue beyond that preview.
 
 ### 2. Eligibility — Adults, Natural Persons Only
 
-The Service is offered exclusively to adults. You must be at least 18 years old or the age of majority in your jurisdiction, whichever is higher, with capacity to contract. This end-user license is for natural persons acting on their own behalf. A company, organization or other entity, and anyone using ORC on its behalf, must first obtain a separate paid commercial license directly from ORC. Rights granted under a separate license remain governed by that license. We may close accounts that violate this section and handle their data as described in the Privacy Policy.
+The Service is offered exclusively to adults. You must be at least 18 years old or the age of majority in your jurisdiction, whichever is higher, with capacity to contract. Only natural persons acting on their own behalf may access the application or its Content under this end-user license. This restriction applies from the first view, including during the timed anonymous preview, whether or not you sign in. When you accept these Terms, you confirm that you act solely on your own behalf unless expressly authorized under the separate agreement described below.
+
+No company, organization or other entity may directly or indirectly view, access, use or evaluate the application or its Content without ORC’s prior written authorization and a separate paid commercial license. This restriction covers employees, contractors, researchers and anyone else acting for an entity, including anyone conducting product research, competitive analysis, benchmarking or data collection for it. Employment alone does not prevent an individual from playing independently on their own behalf.
+
+Authorized organizational access is limited to the individuals, purposes and duration ORC approves in writing and requires dedicated Accounts designated by ORC. Neither a personal Account nor an anonymous preview may be used for that purpose. Organizational authorization does not permit automated access or AI use restricted by Section 11 unless ORC expressly authorizes that activity in writing. Public marketing pages, legal notices and channels for requesting permission remain available without organizational authorization.
+
+If you are bound by these Terms, accessing the application or its Content in violation of this section, or enabling another person or entity to do so, is a breach of these Terms. We may close accounts that violate this section and handle their data as described in the Privacy Policy.
 
 ### 3. Definitions
 
@@ -16,7 +20,7 @@ The Service is offered exclusively to adults. You must be at least 18 years old 
 
 ### 4. Accounts & Security
 
-Use beyond the anonymous preview requires an Account and acceptance of the then-current Terms. Provide accurate information, keep credentials confidential, and answer for activity under your Account. One Account per person; Accounts are personal and non-transferable. Third-party sign-in providers are governed by their own terms.
+Use beyond the anonymous preview requires an Account and acceptance of the then-current Terms. Provide accurate information, keep credentials confidential, and answer for activity under your Account. You may have one personal Account. Any additional organizational Account must be designated by ORC under Section 2. Accounts are individual and non-transferable. Third-party sign-in providers are governed by their own terms.
 
 ### 5. License
 
@@ -32,7 +36,7 @@ These restrictions preserve rights that cannot be waived under applicable law. C
 
 ### 6. Commercial Play License
 
-Individuals acting on their own behalf may charge for game-mastering, stream or monetize recordings of ordinary play, and otherwise charge for playing or presenting ORC. Visibly credit OpenRollClient and link to its official website where the format supports links. These permissions may be revoked under Section 16. Use on behalf of an entity requires the separate license in Section 2.
+Individuals acting on their own behalf may charge for game-mastering, stream or monetize recordings of ordinary play, and otherwise charge for playing or presenting ORC. Visibly credit OpenRollClient and link to its official website where the format supports links. These permissions may be revoked under Section 16. Use on behalf of an entity requires all authorizations and designated Accounts described in Section 2.
 
 You may use ORC’s authoring tools to create, publish, license and sell your own original content, to the extent you hold the rights required to do so. This permission covers your own creative work. It does not grant you rights to sell copies of ORC, or to package, distribute or sell ORC software, proprietary stock assets or third-party material with your creation unless a separate license for that material permits it. You may show ORC as part of the ordinary gameplay and recordings permitted above.
 
@@ -54,7 +58,7 @@ Send copyright notices and, where applicable, counter-notices to legal [at] open
 
 ### 11. AI — We Use It, You Can't Feed It
 
-ORC uses and promotes generative-AI features; AI-assisted content is part of the Service. If you prefer handcrafted content, you may donate art or other contributions — ORC content is built as a community. AI inputs are processed by third-party providers; do not submit personal or confidential data; review AI output before use — it is provided without warranty. Conversely, you may NOT scrape, bulk-extract, or otherwise use the Service, its Content, or its code to train, fine-tune, or ground any machine-learning system, or consume the Service through automated agents, without our direct written authorization.
+ORC uses and promotes generative-AI features; AI-assisted content is part of the Service. If you prefer handcrafted content, you may donate art or other contributions — ORC content is built as a community. AI inputs are processed by third-party providers; do not submit personal or confidential data; review AI output before use — it is provided without warranty. Conversely, you may NOT scrape, bulk-extract, or otherwise use the Service, its Content, or its code to train, fine-tune, or ground any machine-learning system, or use bots, crawlers, AI agents or other automated agents to independently view or access the application or its Content, including during the anonymous preview, without our direct written authorization.
 
 ### 12. Community Submissions — Becoming Official
 

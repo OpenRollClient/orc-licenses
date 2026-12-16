@@ -1,8 +1,8 @@
 # 🎮 Steam end-user license agreement
 
 > [!NOTE]
-> **Plain-language summary · No legal effect**<br>
-> [Read the official legal text →](en.md)
+> **Pending release · Plain-language summary · No legal effect**<br>
+> [Read the proposed legal text →](en.md)
 
 **TL;DR** — You can play offline after signing in and accepting the current Terms. If you buy ORC on Steam, Steam Support handles refund requests.
 
@@ -27,7 +27,7 @@ The Steam agreement brings three things together.
 
 ## Can I charge for a game?
 
-**Yes, if you’re acting for yourself.** Give OpenRollClient visible credit and link to [our website](https://openrollclient.com/) wherever the format allows. Organizations need a separate paid license.
+**Yes, if you’re acting for yourself.** Give OpenRollClient visible credit and link to [our website](https://openrollclient.com/) wherever the format allows. Even to evaluate the app for an organization, you need ORC’s prior written permission, a separate paid license and a dedicated account. Personal accounts and the anonymous preview are off limits for that purpose.
 
 You must be at least 18 and meet the age of majority where you live.
 

@@ -1,10 +1,10 @@
 # 🎲 Terms of Service
 
 > [!NOTE]
-> **Plain-language summary · No legal effect**<br>
-> [Read the official legal text →](en.md)
+> **Pending release · Plain-language summary · No legal effect**<br>
+> [Read the proposed legal text →](en.md)
 
-**TL;DR** — Playing on your own behalf? You can run paid games and keep the rights to your original work. A few rules change when you represent an organization or submit work for official use.
+**TL;DR** — Playing on your own behalf? You can run paid games and keep the rights to your original work. The timed preview is for individuals acting for themselves, too.
 
 ## Who can play?
 
@@ -12,13 +12,21 @@ You must be **at least 18**, meet the age of majority where you live and be able
 
 Once you’re ready to go beyond the anonymous preview, you’ll need an account and must accept the current Terms.
 
+## Can I take a look for work?
+
+**Playing with friends after work?** Your employer doesn’t matter if you’re playing for yourself.
+
+**Checking out ORC for your employer or a client?** Even a quick look inside the app counts. Before you open it, your organization needs [written permission from ORC](mailto:contact@openrollclient.com), a separate paid license and a dedicated account for each approved person. Don’t use the preview, a personal account or an AI agent to get around those rules.
+
+You can still read our public marketing pages and legal notices or contact us to ask for access.
+
 ## Can I earn money with ORC?
 
 | What you want to do | What you need |
 | --- | --- |
 | Charge for GM sessions or monetize streams and recordings of ordinary play | Act on your own behalf. Credit OpenRollClient visibly and link to [our website](https://openrollclient.com/) wherever the format allows. |
 | Sell an adventure you wrote | Make sure you have the rights to everything you’re selling. |
-| Use ORC on behalf of a company or organization | Get a separate paid license from ORC first. |
+| Use ORC on behalf of a company or organization | Get written approval, a paid license and a dedicated account first. |
 
 ## Who owns the map I made?
 

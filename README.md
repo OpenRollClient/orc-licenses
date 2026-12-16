@@ -4,7 +4,10 @@ This is OpenRollClient’s official, read-only public reference for licenses and
 
 ## Current documents
 
-**Use the full legal text for publication and acceptance.** The TL;DRs are plain-language guides with no legal effect. English is the only language with text in this repository so far.
+> [!IMPORTANT]
+> The revised Terms and Steam agreement below are pending release. For the published agreements, see the [latest release tag](https://github.com/OpenRollClient/orc-licenses/tags).
+
+**Use only released legal text for acceptance.** The TL;DRs are plain-language guides with no legal effect. English is the only language with text in this repository so far.
 
 | Document | Friendly summary | Official legal text |
 | --- | --- | --- |
