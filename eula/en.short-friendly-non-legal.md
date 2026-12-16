@@ -4,9 +4,9 @@
 
 ## TL;DR
 
-This README is a plain-language guide. The [full legal text](en.md) governs if anything here differs.
+This plain-language summary has no legal effect. The [full legal text](en.md) governs if anything here differs.
 
-**What am I accepting on Steam?** The [Steam agreement](en.md) brings together ORC’s Terms of Service, Privacy Policy and a notice about Steam updates. You can read the [Terms summary](../player-terms/README.md) and [Privacy summary](../privacy/README.md) separately.
+**What am I accepting on Steam?** The [Steam agreement](en.md) brings together ORC’s Terms of Service, Privacy Policy and a notice about Steam updates. You can read the [Terms summary](../player-terms/en.short-friendly-non-legal.md) and [Privacy summary](../privacy/en.short-friendly-non-legal.md) separately.
 
 **Can I play offline?** Yes, after signing in and accepting the current Terms. Keep the app reasonably up to date. It checks your account again when you reconnect. Losing your connection alone won’t clear cached ORC content.
 

@@ -4,7 +4,7 @@
 
 ## TL;DR
 
-This README is a plain-language guide. The [full legal text](en.md) governs if anything here differs.
+This plain-language summary has no legal effect. The [full legal text](en.md) governs if anything here differs.
 
 **Can I run a paid game?** Yes. If you’re acting for yourself, you can charge for GM sessions and monetize streams or recordings of ordinary play. Give OpenRollClient visible credit and link to [the official site](https://openrollclient.com/) where possible. A business or organization needs a separate paid license before anyone uses ORC on its behalf.
 

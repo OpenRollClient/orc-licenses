@@ -4,7 +4,7 @@
 
 ## TL;DR
 
-This README is a plain-language guide. The [full legal text](en.md) governs if anything here differs.
+This plain-language summary has no legal effect. The [full legal text](en.md) governs if anything here differs.
 
 **Does my campaign stay on my device?** You can keep local copies. Online play sends data through ORC, and cloud features can save characters, campaign memberships and shared table state on our servers.
 
