@@ -10,6 +10,10 @@ Find the agreement for your use of OpenRollClient (ORC), or look up the license 
 | Use or redistribute a library, CLI or WebAssembly module | [Software and content register](REPOSITORIES.md) |
 | Find a notice for a dependency or an asset pack | [Third-party notices and content](REPOSITORIES.md#notices-and-assets) |
 
+## Archived documents
+
+[Player terms 0.9.1](player-terms/0.9.1/en.md) · [Steam agreement record](eula/README.md) · [Software licenses](software/) · [Third-party notices](notices/)
+
 ## How to read the archive
 
 Start with the product, version and distribution channel. A game agreement, a software license and a third-party attribution answer different questions. Each record identifies its own scope. This index grants no additional rights.

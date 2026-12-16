@@ -20,11 +20,14 @@ Match the repository and release to the copy you have. The declaration column re
 | [orc-content-package-dice](https://github.com/OpenRollClient/orc-content-package-dice) | [Inventory](https://github.com/OpenRollClient/orc-content-package-dice/blob/5db061c748926f831d0e96b78699a3a941a6bf39/manifest.json) | Unspecified | — |
 | [orc-content-package-vfxs](https://github.com/OpenRollClient/orc-content-package-vfxs) | [Inventory](https://github.com/OpenRollClient/orc-content-package-vfxs/blob/c88ed8e2849ed373a05ba7f3266a2ae0b2283201/manifest.json) | Unspecified | — |
 | [orc-dice-physics-wasm](https://github.com/OpenRollClient/orc-dice-physics-wasm) | `@openrollclient/dice-physics-wasm` · [v0.1.0](https://github.com/OpenRollClient/orc-dice-physics-wasm/releases/tag/v0.1.0) | Unspecified | — |
+| [orc-docs](https://github.com/OpenRollClient/orc-docs) | [Documentation starter](https://github.com/OpenRollClient/orc-docs/tree/b59960303286f4d340d865ba2836fbbd51332c69) | Unspecified | — |
 | [orc-mcp](https://github.com/OpenRollClient/orc-mcp) | `@openrollclient/mcp` · [v0.2.0](https://github.com/OpenRollClient/orc-mcp/releases/tag/v0.2.0) | Unspecified | — |
 | [orc-orky](https://github.com/OpenRollClient/orc-orky) | `@openrollclient/orky` · [v0.1.0](https://github.com/OpenRollClient/orc-orky/releases/tag/v0.1.0) | Unspecified | — |
 | [orc-vfx](https://github.com/OpenRollClient/orc-vfx) | [Inventory](https://github.com/OpenRollClient/orc-vfx/blob/32ad9735657fb3e9df5f89825739115fd4547977/manifest.json) | Unspecified | — |
 | [rng](https://github.com/OpenRollClient/rng) | `@openrollclient/rng` · [v0.1.0](https://github.com/OpenRollClient/rng/releases/tag/v0.1.0) | Unspecified | — |
 | [tweens](https://github.com/OpenRollClient/tweens) | `@openrollclient/tweens` · [v0.1.0](https://github.com/OpenRollClient/tweens/releases/tag/v0.1.0) | Unspecified | — |
+
+[Archived software licenses](software/) · [Archived third-party notices](notices/)
 
 ## Source code and built packages
 

@@ -143,6 +143,14 @@
       "documents": []
     },
     {
+      "repository": "orc-docs",
+      "url": "https://github.com/OpenRollClient/orc-docs",
+      "ref": "b59960303286f4d340d865ba2836fbbd51332c69",
+      "package": null,
+      "declaredLicense": null,
+      "documents": []
+    },
+    {
       "repository": "orc-mcp",
       "url": "https://github.com/OpenRollClient/orc-mcp",
       "ref": "v0.2.0",

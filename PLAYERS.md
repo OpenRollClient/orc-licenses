@@ -14,6 +14,8 @@ The [ORC Terms of Service](https://openrollclient.com/terms) cover accounts, gam
 
 ## Installed copies
 
+The [archived Steam agreement 0.9.1](eula/0.9.1/en.md) combines the Terms of Service, Privacy Policy and an update notice. The [web terms archive](player-terms/0.9.1/en.md) contains the Terms of Service on their own.
+
 For a Steam installation, identify the game by [Steam app 3325630](https://store.steampowered.com/app/3325630/). Consult the agreement shown for your installation. Record the platform and version when reporting a difference between that text and the web terms.
 
 ## Privacy and attribution
