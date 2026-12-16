@@ -1,0 +1,95 @@
+### 1. The Agreement
+
+These Terms of Service (the "Terms") govern the OpenRollClient application, websites and related services (the "Service"). They are between you and Open Digital Nexus Developers, Inc., a Delaware C Corporation, USA (registered agent: 131 Continental Dr, Suite 305, Newark, DE 19713, US) ("ORC", "we", "us"). By accepting the Terms in-app, you agree to the version presented to you. If you do not agree, do not use the Service beyond the anonymous preview.
+
+### 2. Eligibility — Adults, Natural Persons Only
+
+The Service is offered exclusively to adults. You must be at least 18 years old or the age of majority in your jurisdiction, whichever is higher, with capacity to contract. This end-user license is for natural persons acting on their own behalf. A company, organization or other entity, and anyone using ORC on its behalf, must first obtain a separate paid commercial license directly from ORC. Rights granted under a separate license remain governed by that license. We may close accounts that violate this section and handle their data as described in the Privacy Policy.
+
+### 3. Definitions
+
+"Content" means material available through the Service (compendium entries, artwork, maps, software). "User Content" means material you create, upload, or generate through the Service. "Account" means your registered ORC identity, including third-party sign-in links.
+
+### 4. Accounts & Security
+
+Use beyond the anonymous preview requires an Account and acceptance of the then-current Terms. Provide accurate information, keep credentials confidential, and answer for activity under your Account. One Account per person; Accounts are personal and non-transferable. Third-party sign-in providers are governed by their own terms.
+
+### 5. License
+
+The Service and its Content are licensed. We grant you a limited, personal, non-exclusive, non-transferable license to use the Service, including ordinary installation, downloading and local caching, and offline use under Section 13. We may suspend or terminate this license under Section 16. All rights not expressly granted are reserved.
+
+Subject to rights that applicable law does not allow us to restrict, you may not modify, patch, adapt, reverse engineer, decompile, disassemble, derive source code from or bypass technical protections of proprietary ORC software unless ORC expressly authorizes the activity in a separate written license. Except for copies or uses expressly authorized by these Terms, a separate applicable license or rights you cannot waive, you may not copy for distribution, sell, rent, sublicense, redistribute, rehost or bundle the ORC client, server software, source code, proprietary assets or any part of them. This restriction covers original and modified copies and incorporation into another product or system.
+
+Access to proprietary source code does not itself grant permission to modify or integrate it. If ORC separately authorizes you to modify its proprietary source or integrate its proprietary code or systems into another product or system, that permission is conditional on source sharing. Report every modification and submit its complete source as a pull request or collaboration submission to the ORC repository or channel designated in the authorization. ORC decides whether to accept or merge it and has no obligation to do either.
+
+For an authorized integration, you must also provide ORC the complete corresponding source of the combined product or system as integrated, including the integration code and the build and installation materials needed to use, build and modify it. Before distributing the integration or making it available to other users, make that source available to them as well. Obtain the rights needed to share that source before integrating. Source sharing under this section does not require sharing passwords, private keys or user data.
+
+These restrictions preserve rights that cannot be waived under applicable law. Components released under their own licenses, including open-source components, remain available under those licenses.
+
+### 6. Commercial Play License
+
+Individuals acting on their own behalf may charge for game-mastering, stream or monetize recordings of ordinary play, and otherwise charge for playing or presenting ORC. Visibly credit OpenRollClient and link to its official website where the format supports links. These permissions may be revoked under Section 16. Use on behalf of an entity requires the separate license in Section 2.
+
+You may use ORC’s authoring tools to create, publish, license and sell your own original content, to the extent you hold the rights required to do so. This permission covers your own creative work. It does not grant you rights to sell copies of ORC, or to package, distribute or sell ORC software, proprietary stock assets or third-party material with your creation unless a separate license for that material permits it. You may show ORC as part of the ordinary gameplay and recordings permitted above.
+
+### 7. User Content — Yours, and Your Responsibility
+
+You retain rights in your User Content. For User Content transmitted through the Service, you grant us the non-exclusive, worldwide, royalty-free license needed to host, transmit, display and reproduce it to operate and improve the Service. You are responsible for obtaining the rights you need to upload and share your content. We do not generally pre-screen User Content. We handle notices as described in Section 10 and reserve intermediary protections where their legal requirements are met.
+
+### 8. Mature Content (18+)
+
+The Service permits mature (18+) content, and you are hereby warned you may encounter it. Unlawful content of any kind — including any material sexualizing minors, real or fictional — is prohibited with zero tolerance, will be removed, reported to authorities where required, and results in immediate termination.
+
+### 9. Our Intellectual Property — Protected and Shared
+
+We reserve our rights in ORC’s original material. Where we publish game mechanics or other material under an open license, the license notice accompanying that material states what you may do with it. Third-party material is governed by its accompanying licenses and credits. Third-party trademarks belong to their owners.
+
+### 10. Copyright & Takedown
+
+Send copyright notices and, where applicable, counter-notices to legal@openrollclient.com. Identify the work, the material at issue and where it appears, and include the information required by applicable law. We review notices, take action where appropriate and may terminate repeat infringers.
+
+### 11. AI — We Use It, You Can't Feed It
+
+ORC uses and promotes generative-AI features; AI-assisted content is part of the Service. If you prefer handcrafted content, you may donate art or other contributions — ORC content is built as a community. AI inputs are processed by third-party providers; do not submit personal or confidential data; review AI output before use — it is provided without warranty. Conversely, you may NOT scrape, bulk-extract, or otherwise use the Service, its Content, or its code to train, fine-tune, or ground any machine-learning system, or consume the Service through automated agents, without our direct written authorization.
+
+### 12. Community Submissions — Becoming Official
+
+If you deliberately submit material for adoption into the official Service, you grant us a perpetual, irrevocable, worldwide, royalty-free, sublicensable license to use, modify and distribute that submission as part of the Service, with attribution where practicable. You must hold the rights needed to grant that license. We may decline submissions and do not promise payment. Ordinary play and uploads are governed by Section 7.
+
+### 13. Offline Use — Stay Current
+
+Offline use is permitted for previously-authenticated Accounts, conditioned on keeping the application reasonably up to date and accepting the then-current Terms; the application revalidates the Account when a connection is available. Locally cached Service Content is removed only under an explicit removal order issued by the Service (termination or deletion) — never by mere connectivity loss or session expiry.
+
+### 14. Support, Purchases & Donations
+
+The web edition is available free of charge. If the Steam Early Access edition is offered for purchase, Steam will show the price before you buy. We plan to make the base Steam edition free when version 1.0 is released. Optional supporter subscriptions, donations and creator-platform pledges may be offered separately. Payment, refunds, cancellation and withdrawal are governed by the applicable seller’s terms and your statutory rights. For Steam purchases, use Steam Support to request a refund.
+
+### 15. Virtual Items — No Crypto, No Value
+
+Virtual items, currencies, badges, and achievements have no monetary value, can never be purchased with or redeemed for real money, are non-transferable, and may change or end at any time. The Service contains no cryptocurrency, no NFTs, and no chance-based paid mechanics ("loot boxes"). Virtual items are licensed, not sold.
+
+### 16. Suspension & Termination
+
+You may stop using the Service and close your account at any time. We may restrict or suspend access for violations of these Terms, security risks, unlawful activity or to comply with law. We may also end access if we discontinue the Service. Where required by law, we provide notice, reasons and information on how to challenge the decision. Urgent action may be taken where permitted. Ending access may revoke your licenses under Sections 5 and 6 and trigger the cache removal described in Section 13. Provisions that by their nature apply after termination continue to apply.
+
+### 17. Indie Software, Early Access & Disclaimers
+
+OpenRollClient is independent software in active development. Expect incomplete features, updates, bugs and possible interruptions. Report issues to contact@openrollclient.com.
+
+THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT UNINTERRUPTED OR ERROR-FREE OPERATION OR THE ACCURACY OF CONTENT, DICE RESULTS, OR AI OUTPUT. MANDATORY CONSUMER RIGHTS REMAIN UNAFFECTED.
+
+### 18. Limitation of Liability
+
+To the extent permitted by applicable law, we exclude liability for indirect, incidental, special, consequential or punitive damages, and for loss of data, profits or goodwill. These limitations do not restrict liability that cannot lawfully be limited or any mandatory consumer remedies.
+
+### 19. Indemnification
+
+You will indemnify and hold us harmless from third-party claims arising from your User Content, your use of the Service, or your violation of these Terms or of law — including intellectual-property claims over content you create or share — to the extent permitted by applicable law.
+
+### 20. Changes & Language
+
+We version these Terms and make material changes available before they apply. We notify you and request acceptance where required, and record the version you accept. Translations are provided for convenience. The English version prevails only to the extent allowed by applicable law.
+
+### 21. Governing Law & Forum
+
+Delaware law governs these Terms to the extent permitted, excluding its choice-of-law rules. Where applicable law permits this forum agreement, any dispute arising out of or relating to these Terms or the Service must be brought in a state or federal court located in Delaware, USA. ORC may designate another court of competent jurisdiction where applicable law permits ORC to make that choice. This section does not limit mandatory consumer protections or any right you cannot waive in advance to bring or defend a claim in another forum. Contact us at contact@openrollclient.com.
