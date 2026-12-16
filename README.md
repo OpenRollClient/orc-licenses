@@ -1,14 +1,14 @@
 # OpenRollClient licenses and agreements
 
-This repository is the source of truth for OpenRollClient’s own licenses, Terms of Service, Privacy Policy and platform agreements. Use this page to check the current versions. Each document link identifies a specific version.
+This repository is the source of truth for OpenRollClient’s own licenses, Terms of Service, Privacy Policy and platform agreements. Each document link always points to the current published text. For earlier versions, browse the [release tags](https://github.com/OpenRollClient/orc-licenses/tags) or [commit history](https://github.com/OpenRollClient/orc-licenses/commits/main/).
 
 ## Current documents
 
 | English document | Version | Effective date |
 | --- | --- | --- |
-| [Terms of Service](player-terms/0.9.1/en.md) | 0.9.1 | December 14, 2026 |
-| [Privacy Policy](privacy/0.9.1/en.md) | 0.9.1 | December 14, 2026 |
-| [Steam end-user license agreement](eula/0.9.1/en.md) | 0.9.1 | December 14, 2026 |
+| [Terms of Service](player-terms/en.md) | 0.9.1 | December 14, 2026 |
+| [Privacy Policy](privacy/en.md) | 0.9.1 | December 14, 2026 |
+| [Steam end-user license agreement](eula/en.md) | 0.9.1 | December 14, 2026 |
 
 The [player guide](PLAYERS.md) points to relevant sections for playing, hosting and sharing content. The Steam agreement includes the Terms of Service, Privacy Policy and a Steam update notice.
 
