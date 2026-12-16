@@ -4,7 +4,15 @@
 > **Plain-language summary · No legal effect**<br>
 > [Read the official legal text →](en.md)
 
-**TL;DR** — Your campaign can live on your device. Playing online sends data through ORC, and cloud features can save it on our servers.
+## TL;DR — We don’t sell your personal data
+
+**We don’t share it for behavioral advertising either.** We don’t use third-party advertising cookies.
+
+We save information to make the tools you use work for you. When you save a campaign in the cloud, for example, we keep your table’s progress so everyone can pick up where you left off.
+
+We also use records to keep games safe, fix problems, answer support requests and meet legal obligations. If you choose to get our newsletter, you can unsubscribe at any time.
+
+[Why we use data](en.md#5-purposes--legal-bases) · [Who helps us run ORC](en.md#6-processors--recipients)
 
 ## Where does my data go?
 
