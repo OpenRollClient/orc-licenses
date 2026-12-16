@@ -6,15 +6,15 @@ This is OpenRollClient’s official, read-only public reference for licenses and
 
 **Use the full legal text for publication and acceptance.** The TL;DRs are plain-language guides with no legal effect. English is the only language with text in this repository so far.
 
-| Document | Friendly summary | Official legal text | Version | Effective date |
-| --- | --- | --- | --- | --- |
-| Terms of Service | [TL;DR](player-terms/en.short-friendly-non-legal.md) | [Full legal text](player-terms/en.md) | 0.9.1 | December 14, 2026 |
-| Privacy Policy | [TL;DR](privacy/en.short-friendly-non-legal.md) | [Full legal text](privacy/en.md) | 0.9.1 | December 14, 2026 |
-| Steam end-user license agreement | [TL;DR](eula/en.short-friendly-non-legal.md) | [Full legal text](eula/en.md) | 0.9.1 | December 14, 2026 |
+| Document | Friendly summary | Official legal text |
+| --- | --- | --- |
+| Terms of Service | [TL;DR](player-terms/en.short-friendly-non-legal.md) | [Full legal text](player-terms/en.md) |
+| Privacy Policy | [TL;DR](privacy/en.short-friendly-non-legal.md) | [Full legal text](privacy/en.md) |
+| Steam end-user license agreement | [TL;DR](eula/en.short-friendly-non-legal.md) | [Full legal text](eula/en.md) |
 
 ## Playing and hosting
 
-The [ORC Terms of Service](player-terms/en.md) cover accounts, games and online services. The following section numbers refer to version 0.9.1, effective 14 December 2026. Use the full text when deciding which terms apply.
+The [ORC Terms of Service](player-terms/en.md) cover accounts, games and online services. Use the full text when deciding which terms apply.
 
 | Question | Sections to read |
 | --- | --- |
@@ -28,7 +28,7 @@ The [ORC Terms of Service](player-terms/en.md) cover accounts, games and online 
 
 ## Installed copies
 
-The [Steam agreement 0.9.1](eula/en.md) combines the Terms of Service, Privacy Policy and an update notice. You can also read the [Terms of Service separately](player-terms/en.md).
+The [Steam agreement](eula/en.md) combines the Terms of Service, Privacy Policy and an update notice. You can also read the [Terms of Service separately](player-terms/en.md).
 
 For a Steam installation, identify the game by [Steam app 3325630](https://store.steampowered.com/app/3325630/). Consult the agreement shown for your installation. Compare the version and effective date with the [agreement on Steam](https://store.steampowered.com/eula/3325630_eula_0).
 
@@ -36,7 +36,7 @@ For a Steam installation, identify the game by [Steam app 3325630](https://store
 
 Read the [Privacy Policy](privacy/en.md) for details about data collection, retention and your rights. Compare the [website Terms](https://openrollclient.com/terms) and [website Privacy Policy](https://openrollclient.com/privacy) with the current documents above.
 
-For earlier versions, browse the [release tags](https://github.com/OpenRollClient/orc-licenses/tags) or [commit history](https://github.com/OpenRollClient/orc-licenses/commits/main/). To confirm a particular version, use its tag or commit.
+For earlier versions, browse [releases](https://github.com/OpenRollClient/orc-licenses/releases), [tags](https://github.com/OpenRollClient/orc-licenses/tags), or [commit history](https://github.com/OpenRollClient/orc-licenses/commits/main/). To confirm a particular version, use its tag or commit.
 
 ## Translation placeholders
 
